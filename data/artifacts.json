@@ -1,0 +1,442 @@
+[
+  {
+    "id": "rosetta-stone",
+    "name": "Rosetta Stone",
+    "gallery": "ancient-egypt",
+    "period": "Ptolemaic Period",
+    "category": "Inscription",
+    "origin": "Memphis, Egypt (found at Rashid, Nile Delta)",
+    "date": "196 BCE",
+    "yearSort": -196,
+    "summary": "A granodiorite stele carrying one royal decree in three scripts, the key that let scholars read Egyptian hieroglyphs.",
+    "description": "The Rosetta Stone is a broken slab of dark granodiorite inscribed with a decree issued at Memphis in 196 BCE on behalf of the young king Ptolemy V. The same text is carved three times: in Egyptian hieroglyphs, in Demotic script and in Ancient Greek. French soldiers rebuilding a fort near the town of Rashid, known to Europeans as Rosetta, found it in 1799, and it passed into British hands after the French defeat in Egypt.",
+    "significance": "Because scholars could read Ancient Greek, the Greek text gave them a way into the other two scripts. Jean-Francois Champollion announced his breakthrough in deciphering hieroglyphs in 1822, opening three thousand years of Egyptian writing to modern readers.",
+    "facts": [
+      "The decree confirms the rights and privileges of the Egyptian priesthood and lists the tax reliefs granted by the king.",
+      "The stone is a fragment of a larger stele; the top and parts of both sides are missing.",
+      "It has been in the British Museum in London since 1802.",
+      "The name Rosetta Stone is now used for any key that unlocks a hidden meaning."
+    ],
+    "image": {
+      "src": "/images/artifacts/rosetta-stone.jpg",
+      "alt": "Photograph of Rosetta Stone",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Rosetta%20Stone"
+    },
+    "relatedIds": [
+      "papyrus-of-ani",
+      "tutankhamun-mask",
+      "iron-pillar-delhi"
+    ],
+    "featured": true
+  },
+  {
+    "id": "tutankhamun-mask",
+    "name": "Mask of Tutankhamun",
+    "gallery": "ancient-egypt",
+    "period": "New Kingdom, 18th Dynasty",
+    "category": "Sculpture",
+    "origin": "Thebes, Egypt (tomb KV62, Valley of the Kings)",
+    "date": "c. 1323 BCE",
+    "yearSort": -1323,
+    "summary": "The solid gold funerary mask that covered the head and shoulders of the boy king's mummy.",
+    "description": "Placed directly over the mummy of Tutankhamun, this mask portrays the young pharaoh wearing the royal nemes headcloth, a false ceremonial beard and a broad collar. It is made of two sheets of gold joined together and inlaid with lapis lazuli, quartz, obsidian, carnelian and coloured glass. A protective spell from the Book of the Dead is engraved on the back of the shoulders.",
+    "significance": "Howard Carter's team uncovered the nearly intact tomb in 1922, and the mask became the best-known image of ancient Egypt. It shows the skill of royal workshops and the belief that gold, the flesh of the gods, would make the king divine in the afterlife.",
+    "facts": [
+      "The mask weighs about 10 kilograms and is made largely of solid gold.",
+      "The cobra and vulture on the brow represent Lower and Upper Egypt.",
+      "The tomb was discovered by Howard Carter in November 1922.",
+      "The mask is displayed at the Egyptian Museum in Cairo."
+    ],
+    "image": {
+      "src": "/images/artifacts/tutankhamun-mask.jpg",
+      "alt": "Photograph of Mask of Tutankhamun",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Mask%20of%20Tutankhamun"
+    },
+    "relatedIds": [
+      "nefertiti-bust",
+      "papyrus-of-ani",
+      "rosetta-stone"
+    ],
+    "featured": true
+  },
+  {
+    "id": "papyrus-of-ani",
+    "name": "Papyrus of Ani",
+    "gallery": "ancient-egypt",
+    "period": "New Kingdom, 19th Dynasty",
+    "category": "Manuscript",
+    "origin": "Thebes, Egypt",
+    "date": "c. 1250 BCE",
+    "yearSort": -1250,
+    "summary": "A painted Book of the Dead scroll made for the scribe Ani, famous for its judgement of the heart scene.",
+    "description": "The Papyrus of Ani is a richly illustrated scroll more than 23 metres long, prepared for Ani, a royal scribe and temple accountant at Thebes. It holds a collection of spells, known today as the Book of the Dead, meant to guide the dead through the underworld. Its colourful vignettes show Ani and his wife Tutu before the gods.",
+    "significance": "The best-known scene shows Ani's heart weighed against the feather of Maat, goddess of truth, while the god Thoth records the result. The papyrus gives a vivid picture of Egyptian beliefs about justice, morality and life after death.",
+    "facts": [
+      "Egyptians called the text the Spells for Going Forth by Day.",
+      "In the weighing scene a heart heavier than the feather was devoured by the creature Ammit.",
+      "The scroll was acquired for the British Museum in 1888.",
+      "Scribes copied spells onto papyrus and left spaces for the owner's name."
+    ],
+    "image": {
+      "src": "/images/artifacts/papyrus-of-ani.jpg",
+      "alt": "Photograph of Papyrus of Ani",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Papyrus%20of%20Ani"
+    },
+    "relatedIds": [
+      "rosetta-stone",
+      "tutankhamun-mask",
+      "nefertiti-bust"
+    ]
+  },
+  {
+    "id": "nefertiti-bust",
+    "name": "Bust of Nefertiti",
+    "gallery": "ancient-egypt",
+    "period": "New Kingdom, Amarna Period",
+    "category": "Sculpture",
+    "origin": "Amarna (ancient Akhetaten), Egypt",
+    "date": "c. 1345 BCE",
+    "yearSort": -1345,
+    "summary": "A painted limestone portrait of Queen Nefertiti, celebrated for its balance and its elegant long neck.",
+    "description": "This painted limestone bust, finished with layers of stucco, shows Nefertiti, the principal wife of the pharaoh Akhenaten, in a tall blue crown wrapped with a gold band. It was found in 1912 by a German excavation led by Ludwig Borchardt in the workshop of the sculptor Thutmose at Amarna. Its colours are remarkably well preserved.",
+    "significance": "The bust is a leading example of Amarna art, the naturalistic style that flourished while Akhenaten promoted worship of the sun disc Aten. It is also at the centre of a long debate about whether such finds should return to their country of origin.",
+    "facts": [
+      "The bust is about 50 centimetres tall.",
+      "The left eye was never inlaid, while the right eye has a quartz inlay.",
+      "Her name means the beautiful one has come.",
+      "It is held in the Neues Museum in Berlin."
+    ],
+    "image": {
+      "src": "/images/artifacts/nefertiti-bust.jpg",
+      "alt": "Photograph of Bust of Nefertiti",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Bust%20of%20Nefertiti"
+    },
+    "relatedIds": [
+      "tutankhamun-mask",
+      "papyrus-of-ani",
+      "dancing-girl"
+    ]
+  },
+  {
+    "id": "dancing-girl",
+    "name": "Dancing Girl of Mohenjo-daro",
+    "gallery": "indus-valley",
+    "period": "Mature Harappan Period",
+    "category": "Sculpture",
+    "origin": "Mohenjo-daro, Sindh, Pakistan",
+    "date": "c. 2500 BCE",
+    "yearSort": -2500,
+    "summary": "A small bronze figure of a young woman in a confident pose, cast about 4,500 years ago.",
+    "description": "The Dancing Girl is a bronze statuette about 10 centimetres tall, found at Mohenjo-daro in 1926. The figure stands with one hand on her hip and the other arm lined with bangles, her head tilted back and her hair gathered in a bun. She is naked except for a necklace, and her slender body and relaxed stance give the figure remarkable life.",
+    "significance": "The statuette shows that Indus craftspeople knew the lost-wax method of casting metal, which remained in use in South Asia for thousands of years. Its natural pose suggests a lively tradition of figurative art in a civilization whose writing remains undeciphered.",
+    "facts": [
+      "The figure is about 10.5 centimetres tall.",
+      "It was made by the lost-wax casting technique.",
+      "The name Dancing Girl comes from the excavators; her real role is unknown.",
+      "The original is in the National Museum, New Delhi."
+    ],
+    "image": {
+      "src": "/images/artifacts/dancing-girl.jpg",
+      "alt": "Photograph of Dancing Girl of Mohenjo-daro",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Dancing%20Girl%20Mohenjo-daro"
+    },
+    "relatedIds": [
+      "priest-king",
+      "pashupati-seal",
+      "great-bath"
+    ],
+    "featured": true
+  },
+  {
+    "id": "priest-king",
+    "name": "Priest-King of Mohenjo-daro",
+    "gallery": "indus-valley",
+    "period": "Mature Harappan Period",
+    "category": "Sculpture",
+    "origin": "Mohenjo-daro, Sindh, Pakistan",
+    "date": "c. 2000 BCE",
+    "yearSort": -2000,
+    "summary": "A steatite bust of a bearded man in a patterned robe, one of the few large sculptures of the Indus cities.",
+    "description": "This 17-centimetre-high bust of soapstone shows a bearded man with a fillet around his head, an armband and a robe worn over one shoulder and decorated with a trefoil pattern. His half-closed eyes and neatly trimmed beard give him a calm, composed look. Traces of red pigment remain in the trefoils.",
+    "significance": "Excavators called the figure the Priest-King, although no one knows whether he was a priest, a ruler or someone else. The sculpture is a rare hint of how leaders or ritual specialists may have been portrayed in a society that left no royal inscriptions.",
+    "facts": [
+      "The trefoil pattern was originally filled with red paste.",
+      "The back of the head has holes that may have held a headdress or ornament.",
+      "It was found at Mohenjo-daro in 1927.",
+      "The sculpture is in the National Museum of Pakistan, Karachi."
+    ],
+    "image": {
+      "src": "/images/artifacts/priest-king.jpg",
+      "alt": "Photograph of Priest-King of Mohenjo-daro",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Priest%20King%20Mohenjo-daro"
+    },
+    "relatedIds": [
+      "dancing-girl",
+      "pashupati-seal",
+      "great-bath"
+    ]
+  },
+  {
+    "id": "pashupati-seal",
+    "name": "Pashupati Seal",
+    "gallery": "indus-valley",
+    "period": "Mature Harappan Period",
+    "category": "Seal",
+    "origin": "Mohenjo-daro, Sindh, Pakistan",
+    "date": "c. 2350-2000 BCE",
+    "yearSort": -2350,
+    "summary": "A steatite seal showing a horned seated figure surrounded by animals, among the most debated images of the Indus world.",
+    "description": "This square steatite seal, found at Mohenjo-daro, shows a figure with a horned headdress seated in a cross-legged posture with arms stretched out. Around the figure are an elephant, a tiger, a rhinoceros and a buffalo, and a line of undeciphered Indus script runs along the top. Seals like this were pressed into clay to mark ownership or goods.",
+    "significance": "Early scholars saw in the figure an early form of the god Shiva as Pashupati, lord of animals, and linked it to later yoga traditions. Many historians now call that reading uncertain, and the seal is a good example of how little can be proved without a readable script.",
+    "facts": [
+      "Over 4,000 inscribed Indus seals have been found, almost all with short texts.",
+      "The animals include an elephant, a tiger, a rhinoceros and a buffalo.",
+      "The Indus script has not been deciphered.",
+      "The seal is kept in the National Museum, New Delhi."
+    ],
+    "image": {
+      "src": "/images/artifacts/pashupati-seal.jpg",
+      "alt": "Photograph of Pashupati Seal",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Pashupati%20Seal"
+    },
+    "relatedIds": [
+      "dancing-girl",
+      "priest-king",
+      "great-bath"
+    ]
+  },
+  {
+    "id": "great-bath",
+    "name": "The Great Bath",
+    "gallery": "indus-valley",
+    "period": "Mature Harappan Period",
+    "category": "Architecture",
+    "origin": "Mohenjo-daro, Sindh, Pakistan",
+    "date": "c. 2500 BCE",
+    "yearSort": -2500,
+    "summary": "A watertight brick pool at the heart of Mohenjo-daro, often called the world's earliest public water tank.",
+    "description": "The Great Bath is a rectangular pool about 12 metres long, 7 metres wide and 2.4 metres deep, set in a courtyard on the raised citadel of Mohenjo-daro. Flights of steps lead down at both ends. The bricks are finely fitted and sealed with a layer of natural bitumen, and a drain carried water away.",
+    "significance": "The bath shows engineering skill and a city that invested in shared structures. It may have been used for ritual bathing. Together with the grid of streets and covered drains, it reflects careful urban planning, and Mohenjo-daro is a UNESCO World Heritage Site.",
+    "facts": [
+      "The pool was waterproofed with bitumen, a natural tar.",
+      "Mohenjo-daro means mound of the dead in Sindhi.",
+      "The city was built on a grid with covered drains along the streets.",
+      "UNESCO inscribed Mohenjo-daro as a World Heritage Site in 1980."
+    ],
+    "image": {
+      "src": "/images/artifacts/great-bath.jpg",
+      "alt": "Photograph of The Great Bath",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=The%20Great%20Bath%20Mohenjo-daro"
+    },
+    "relatedIds": [
+      "dancing-girl",
+      "pashupati-seal",
+      "priest-king"
+    ]
+  },
+  {
+    "id": "iron-pillar-delhi",
+    "name": "Iron Pillar of Delhi",
+    "gallery": "medieval-india",
+    "period": "Gupta Period",
+    "category": "Architecture",
+    "origin": "Delhi, India (made in the Gupta Empire)",
+    "date": "c. 400 CE",
+    "yearSort": 400,
+    "summary": "A seven-metre wrought-iron column that has stood for about 1,600 years with very little corrosion.",
+    "description": "The Iron Pillar stands in the Qutb complex at Mehrauli in Delhi. It is about 7.2 metres tall, weighs more than six tonnes and was forged from wrought iron. A Sanskrit inscription in Gupta script praises a king named Chandra, usually identified as the Gupta emperor Chandragupta II. The pillar was probably moved to Delhi in the early medieval period.",
+    "significance": "The pillar's resistance to rust has fascinated metallurgists. Studies point to the iron's high phosphorus content and a thin protective layer that formed on its surface. It is evidence of advanced ironworking in early India and a survivor of the medieval city that grew around it.",
+    "facts": [
+      "The pillar is about 7.2 metres tall and weighs over six tonnes.",
+      "The Sanskrit inscription is written in Gupta-period script.",
+      "A thin protective film of iron compounds has slowed its rusting.",
+      "It stands beside the Qutb Minar in the Qutb complex."
+    ],
+    "image": {
+      "src": "/images/artifacts/iron-pillar-delhi.jpg",
+      "alt": "Photograph of Iron Pillar of Delhi",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Iron%20Pillar%20Delhi"
+    },
+    "relatedIds": [
+      "qutb-minar",
+      "chola-nataraja",
+      "rosetta-stone"
+    ],
+    "featured": true
+  },
+  {
+    "id": "chola-nataraja",
+    "name": "Chola Nataraja Bronze",
+    "gallery": "medieval-india",
+    "period": "Chola Period",
+    "category": "Sculpture",
+    "origin": "Tamil Nadu, India",
+    "date": "11th century CE",
+    "yearSort": 1050,
+    "summary": "A bronze of Shiva as the lord of dance, ringed with flames, the most recognisable image of Chola art.",
+    "description": "Chola Nataraja bronzes show Shiva dancing within a circle of flames. In his upper right hand he holds a small drum, in his upper left a flame, and his lower right hand is raised in a gesture of reassurance. One foot rests on a dwarf who represents ignorance, and the other is raised in graceful balance. The images were cast by the lost-wax method and carried in temple processions.",
+    "significance": "The dancing Shiva expresses ideas of creation, preservation and destruction in a single image. Chola bronzes are admired as high points of South Asian sculpture, and the Nataraja remains a living object of worship, especially at the temple of Chidambaram.",
+    "facts": [
+      "The ring of flames represents the cycle of the universe.",
+      "The dwarf beneath Shiva's foot is called Apasmara.",
+      "The bronzes were made by the lost-wax technique.",
+      "Many Nataraja bronzes were used in temple festivals and processions."
+    ],
+    "image": {
+      "src": "/images/artifacts/chola-nataraja.jpg",
+      "alt": "Photograph of Chola Nataraja Bronze",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Chola%20Nataraja"
+    },
+    "relatedIds": [
+      "iron-pillar-delhi",
+      "qutb-minar",
+      "dancing-girl"
+    ],
+    "featured": true
+  },
+  {
+    "id": "qutb-minar",
+    "name": "Qutb Minar",
+    "gallery": "medieval-india",
+    "period": "Delhi Sultanate",
+    "category": "Architecture",
+    "origin": "Mehrauli, Delhi, India",
+    "date": "Begun 1199 CE",
+    "yearSort": 1199,
+    "summary": "A fluted red sandstone tower about 73 metres high, among the tallest brick-and-stone minarets in the world.",
+    "description": "The Qutb Minar rises in five tapering storeys, each marked by a balcony and covered with bands of Arabic inscriptions and carved ornament. Qutb ud-Din Aibak began it at the start of the Delhi Sultanate, Iltutmish added storeys, and Firoz Shah Tughlaq repaired it and added the upper storeys in the 14th century. A spiral stair of about 379 steps climbs inside.",
+    "significance": "The tower marks the arrival of the Delhi Sultanate and blends Indo-Islamic building traditions. Its inscriptions and carving record the work of many hands over almost two centuries, and the complex around it was inscribed as a UNESCO World Heritage Site in 1993.",
+    "facts": [
+      "The tower is about 72.5 metres high.",
+      "The base is about 14 metres across and the top about 2.7 metres.",
+      "It has five storeys built in red sandstone and marble.",
+      "The Iron Pillar stands in the same complex."
+    ],
+    "image": {
+      "src": "/images/artifacts/qutb-minar.jpg",
+      "alt": "Photograph of Qutb Minar",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Qutb%20Minar"
+    },
+    "relatedIds": [
+      "iron-pillar-delhi",
+      "chola-nataraja",
+      "harmandir-sahib"
+    ]
+  },
+  {
+    "id": "harmandir-sahib",
+    "name": "Harmandir Sahib (Golden Temple)",
+    "gallery": "sikh-heritage",
+    "period": "Early Sikh Period",
+    "category": "Architecture",
+    "origin": "Amritsar, Punjab, India",
+    "date": "Completed 1604 CE",
+    "yearSort": 1604,
+    "summary": "The holiest gurdwara of Sikhism, a gilded sanctuary rising from the middle of a sacred pool.",
+    "description": "Harmandir Sahib, also called the Golden Temple, stands at the centre of the Amrit Sarovar in Amritsar. It was built under Guru Arjan, who had the building set below ground level and given doors on all four sides to show that it welcomes people of every background. A causeway links the shrine to the surrounding complex. In 1604 the Adi Granth was installed inside.",
+    "significance": "The temple is the spiritual centre of the Sikh community. Its open doors and its free kitchen, the langar, serving every visitor, express Sikh ideas of equality and service. In the early 19th century, Maharaja Ranjit Singh sponsored the gold plating and marble work that give it its present look.",
+    "facts": [
+      "The four doors face the four directions as a sign of welcome.",
+      "Tradition says the foundation was laid in 1588.",
+      "The langar serves free vegetarian meals to all visitors.",
+      "The gold plating dates from the reign of Maharaja Ranjit Singh."
+    ],
+    "image": {
+      "src": "/images/artifacts/harmandir-sahib.jpg",
+      "alt": "Photograph of Harmandir Sahib (Golden Temple)",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Harmandir%20Sahib"
+    },
+    "relatedIds": [
+      "guru-granth-sahib",
+      "golden-throne",
+      "qutb-minar"
+    ],
+    "featured": true
+  },
+  {
+    "id": "golden-throne",
+    "name": "Golden Throne of Maharaja Ranjit Singh",
+    "gallery": "sikh-heritage",
+    "period": "Sikh Empire",
+    "category": "Furniture",
+    "origin": "Lahore, Punjab",
+    "date": "c. 1820s-1830s",
+    "yearSort": 1830,
+    "summary": "A lotus-shaped throne covered in gold sheet, made in Lahore for the ruler of the Sikh Empire.",
+    "description": "This octagonal throne was made for Maharaja Ranjit Singh, who ruled the Sikh Empire from Lahore. The craftsman Hafiz Muhammad Multani covered a wooden frame with sheets of gold worked in repousse, forming a bowl of lotus petals and a rounded back. Ranjit Singh preferred to sit on such a throne in his court at Lahore.",
+    "significance": "The throne reflects the wealth and artistry of the Lahore court. After the British annexation of Punjab in 1849 it was taken to Britain, and it is now in the Victoria and Albert Museum in London, where it is an important part of the story of Sikh sovereignty.",
+    "facts": [
+      "The throne is shaped like a lotus blossom.",
+      "It was made by Hafiz Muhammad Multani.",
+      "The gold sheet was worked by the repousse method.",
+      "It is held by the Victoria and Albert Museum in London."
+    ],
+    "image": {
+      "src": "/images/artifacts/golden-throne.jpg",
+      "alt": "Photograph of Golden Throne of Maharaja Ranjit Singh",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Golden%20Throne%20Maharaja%20Ranjit%20Singh"
+    },
+    "relatedIds": [
+      "harmandir-sahib",
+      "guru-granth-sahib",
+      "dancing-girl"
+    ]
+  },
+  {
+    "id": "guru-granth-sahib",
+    "name": "Guru Granth Sahib (Adi Granth)",
+    "gallery": "sikh-heritage",
+    "period": "Early Sikh Period",
+    "category": "Manuscript",
+    "origin": "Amritsar, Punjab, India",
+    "date": "1604 CE",
+    "yearSort": 1604,
+    "summary": "The sacred scripture of the Sikhs, first compiled in 1604 and revered as the eternal Guru.",
+    "description": "The first version, the Adi Granth, was compiled by Guru Arjan in 1604, with the scribe Bhai Gurdas writing it out. It gathers hymns of the Sikh Gurus together with verses of saints from different traditions, including Kabir, Ravidas, Namdev and Sheikh Farid. The final text runs to 1,430 pages and is written in the Gurmukhi script, set to ragas of Indian music.",
+    "significance": "In 1708 Guru Gobind Singh declared the scripture to be the eternal Guru of the Sikhs. It is treated with deep reverence rather than as a museum object, and its inclusion of voices from many communities reflects the Sikh commitment to unity and equality.",
+    "facts": [
+      "The scripture has 1,430 pages in the standard printed form.",
+      "It is arranged by raga, the musical modes of Indian tradition.",
+      "It contains compositions by Hindu and Muslim saints as well as the Gurus.",
+      "The Adi Granth was first installed at Harmandir Sahib in 1604."
+    ],
+    "image": {
+      "src": "/images/artifacts/guru-granth-sahib.jpg",
+      "alt": "Photograph of Guru Granth Sahib (Adi Granth)",
+      "credit": "Image supplied by project team; original photographer not provided.",
+      "license": "License not provided with uploaded image; verify before public distribution.",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Guru%20Granth%20Sahib"
+    },
+    "relatedIds": [
+      "harmandir-sahib",
+      "golden-throne",
+      "rosetta-stone"
+    ]
+  }
+]

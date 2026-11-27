@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Priest-King of Mohenjo-daro">
+<defs>
+<radialGradient id="g" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#3a2216"/><stop offset="1" stop-color="#0e0d0b"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<g fill="none" stroke="#a0522d" stroke-opacity="0.45">
+<circle cx="600" cy="360" r="120" stroke-width="2"/>
+<circle cx="600" cy="360" r="190" stroke-width="1.5"/>
+<circle cx="600" cy="360" r="260" stroke-width="1"/>
+<circle cx="600" cy="360" r="330" stroke-width="0.75"/>
+<path d="M600 190 L640 330 L780 360 L640 390 L600 530 L560 390 L420 360 L560 330 Z" stroke-width="2"/>
+</g>
+<rect x="60" y="60" width="1080" height="780" fill="none" stroke="#c9a24b" stroke-opacity="0.35"/>
+<text x="90" y="740" font-family="Georgia, serif" font-size="56" fill="#f2ebdd">Priest-King of Mohenjo-daro</text>
+<text x="90" y="790" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#c9a24b">INDUS VALLEY  |  C. 2000 BCE</text>
+<text x="1110" y="110" text-anchor="end" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#a39a88">PLACEHOLDER IMAGE</text>
+</svg>

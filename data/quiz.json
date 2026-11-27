@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q1",
+    "question": "Which three scripts appear on the Rosetta Stone?",
+    "options": [
+      "Hieroglyphs, Demotic and Ancient Greek",
+      "Hieroglyphs, Latin and Aramaic",
+      "Cuneiform, Demotic and Greek",
+      "Hieratic, Phoenician and Greek"
+    ],
+    "correctIndex": 0,
+    "explanation": "The same decree is carved in hieroglyphs, Demotic and Greek. Scholars could read Greek, which helped them decipher the other two.",
+    "artifactId": "rosetta-stone"
+  },
+  {
+    "id": "q2",
+    "question": "Who discovered the tomb of Tutankhamun in 1922?",
+    "options": [
+      "Ludwig Borchardt",
+      "Howard Carter",
+      "Ernest Mackay",
+      "John Marshall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Howard Carter's team found the nearly intact tomb in the Valley of the Kings in November 1922.",
+    "artifactId": "tutankhamun-mask"
+  },
+  {
+    "id": "q3",
+    "question": "In the famous scene of the Papyrus of Ani, the heart of the dead is weighed against what?",
+    "options": [
+      "A golden weight",
+      "The feather of Maat",
+      "A lotus flower",
+      "A stone of Thoth"
+    ],
+    "correctIndex": 1,
+    "explanation": "The heart is weighed against the feather of Maat, the goddess of truth. A heavier heart meant the person had not lived justly.",
+    "artifactId": "papyrus-of-ani"
+  },
+  {
+    "id": "q4",
+    "question": "Which technique was used to cast the Dancing Girl of Mohenjo-daro?",
+    "options": [
+      "Hammered sheet metal",
+      "Stone carving",
+      "Lost-wax casting",
+      "Clay moulding"
+    ],
+    "correctIndex": 2,
+    "explanation": "The statuette was made by lost-wax casting, a method still used in South Asia today.",
+    "artifactId": "dancing-girl"
+  },
+  {
+    "id": "q5",
+    "question": "What natural material waterproofed the bricks of the Great Bath?",
+    "options": [
+      "Lime plaster",
+      "Beeswax",
+      "Clay slip",
+      "Bitumen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Builders sealed the fitted bricks with bitumen, a natural tar, to keep the pool watertight.",
+    "artifactId": "great-bath"
+  },
+  {
+    "id": "q6",
+    "question": "What is the Iron Pillar of Delhi famous for?",
+    "options": [
+      "Resisting rust for about 1,600 years",
+      "Being made of pure gold",
+      "Holding an ancient lamp",
+      "Predicting eclipses"
+    ],
+    "correctIndex": 0,
+    "explanation": "Its wrought iron, rich in phosphorus, formed a thin protective layer that slowed rusting.",
+    "artifactId": "iron-pillar-delhi"
+  },
+  {
+    "id": "q7",
+    "question": "In a Chola Nataraja bronze, what does the ring of flames represent?",
+    "options": [
+      "A royal crown",
+      "The sun god's chariot",
+      "The cycle of the universe",
+      "The walls of a temple"
+    ],
+    "correctIndex": 2,
+    "explanation": "The circle of flames surrounding the dancing Shiva represents the cycle of creation and destruction of the universe.",
+    "artifactId": "chola-nataraja"
+  },
+  {
+    "id": "q8",
+    "question": "Who began building the Qutb Minar in Delhi?",
+    "options": [
+      "Akbar",
+      "Qutb ud-Din Aibak",
+      "Shah Jahan",
+      "Ashoka"
+    ],
+    "correctIndex": 1,
+    "explanation": "Qutb ud-Din Aibak began the tower around 1199. Later rulers such as Iltutmish and Firoz Shah Tughlaq added storeys.",
+    "artifactId": "qutb-minar"
+  },
+  {
+    "id": "q9",
+    "question": "How many doors does Harmandir Sahib have?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "correctIndex": 2,
+    "explanation": "It has four doors facing the four directions to show that people of every background are welcome.",
+    "artifactId": "harmandir-sahib"
+  },
+  {
+    "id": "q10",
+    "question": "Who compiled the first version of the Sikh scripture, the Adi Granth, in 1604?",
+    "options": [
+      "Guru Nanak",
+      "Guru Arjan",
+      "Guru Hargobind",
+      "Guru Gobind Singh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guru Arjan compiled the Adi Granth in 1604, and it was installed at Harmandir Sahib.",
+    "artifactId": "guru-granth-sahib"
+  }
+]
